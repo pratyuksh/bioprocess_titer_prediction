@@ -1,4 +1,3 @@
-
 from pydantic import BaseModel, model_validator
 
 _REQUIRED_KEYS = {
